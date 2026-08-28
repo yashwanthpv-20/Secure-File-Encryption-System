@@ -1,0 +1,6 @@
+encryption_key.key
+authorized_emails.json
+*.pdf
+*.enc
+__pycache__/
+*.pyc
